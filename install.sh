@@ -17,8 +17,9 @@ fi
 
 # 2) Claude Code（第一秘書）
 if ! command -v claude >/dev/null 2>&1; then
-  echo "[2/3] Claude Code を入れます"
-  curl -fsSL https://claude.ai/install.sh | bash
+  echo "[2/3] Claude Code を入れます（公式インストーラ）"
+  # 中身を確認してから入れたい場合: curl --proto '=https' --tlsv1.2 -fsSL https://claude.ai/install.sh -o /tmp/claude-install.sh && less /tmp/claude-install.sh && bash /tmp/claude-install.sh
+  curl --proto '=https' --tlsv1.2 -fsSL --max-time 180 https://claude.ai/install.sh | bash
   echo 'export PATH="$HOME/.local/bin:$PATH"' >> ~/.zshrc
   echo "  → 新しいターミナルで PATH が通ります"
 else
@@ -28,6 +29,7 @@ fi
 # 3) Codex（第二秘書）
 if ! command -v codex >/dev/null 2>&1; then
   echo "[3/3] Codex を入れます"
+  # 再現性重視なら版を固定: npm install -g @openai/codex@<動作確認した版>
   npm install -g @openai/codex
 else
   echo "[3/3] Codex: 既にあり"

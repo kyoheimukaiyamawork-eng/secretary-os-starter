@@ -3,6 +3,8 @@
 `/onboard` の「はい / いいえ」で `true` にしたものだけ、generator が組み込みます。
 一覧・各機能の効率（時短効果）は **[../onboarding-map.html](../onboarding-map.html)** を参照。
 
+> **v0.1 実装状況**: テンプレ実体があるのは `codex_consult` と `ntfy`。他は順次追加（generator は未整備モジュールを dry-run で警告します）。
+
 | モジュール | 役割 |
 |---|---|
 | `codex_consult` | 第二秘書Codex合議（/consult・実装前チェック・デプロイ前レビュー） |
