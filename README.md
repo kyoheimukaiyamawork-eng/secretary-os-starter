@@ -1,5 +1,14 @@
 # secretary-os-starter
 
+## ⚡ 受け取った人へ — 最短3ステップ
+1. `git clone https://github.com/kyoheimukaiyamawork-eng/secretary-os-starter.git && cd secretary-os-starter`
+2. **Windows**: PowerShell で `./install.ps1` ／ **Mac**: `bash install.sh`
+3. `claude` を起動 → `/login` → チャットで `/onboard`（質問に「はい/いいえ」で答えるだけ）
+
+> これだけで自分仕様の秘書OSが立ち上がります。全体像は [`onboarding-map.html`](./onboarding-map.html) を参照。
+
+---
+
 Cursor + Claude Code + Codex(ChatGPT) + Notion で動く **AI秘書OS** を、受け取った人が **自分仕様で立ち上げる** ためのスターターキット。
 
 受け取った人は `/onboard` で「**はい / いいえ**」を選ぶだけ。
