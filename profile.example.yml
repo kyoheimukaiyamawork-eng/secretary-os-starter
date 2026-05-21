@@ -1,0 +1,41 @@
+# secretary-os-starter — オンボーディング回答プロフィール（例）
+# /onboard が対話で生成します。true=入れる / false=入れない。
+# core(マスト) は最初から true 固定（安全のため外せません）。
+
+os: mac                  # mac | windows
+project_dir: ~/secretary-os
+language: ja
+tone: polite             # polite | casual | concise
+
+# 🟢 コア（マスト・固定ON・外せない安全ライン）
+core:
+  secretary: true        # 窓口・TODO・notes・引き継ぎ
+  briefing: true         # 朝のブリーフィング
+  night_batch: true      # 夜間バッチ自走
+  task_hygiene: true     # 完了タスク自動整理
+  model_routing: true    # モデル使い分け
+  guardrails: true       # シークレット保護・capacity管理
+
+# ⚪ 任意（/onboard で はい/いいえ）
+optional:
+  codex_consult: true
+  statusline: false
+  ntfy: false
+  voice_input: false
+  dept_engineering: false
+  dept_finance: false
+  dept_marketing: false
+  dept_career: false
+  dept_condition: false
+  night_learning: false
+  knowledge_vault: false
+  vps_24h: false
+  mail_auto: false
+  notion_sync: false
+  dashboard: false
+  quality_check: false
+
+# 🔒 個人的（既定OFF・リスク理解の上で）
+personal:
+  trading_bot: false     # FX/暗号資産の自動売買（実損失リスク）
+  autonomous_day: false  # 半日〜全日 自走
